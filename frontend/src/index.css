@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 24px;
+}
+
+header {
+  margin-bottom: 35px;
+}
+
+header h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #667085;
+  font-size: 17px;
+}
+
+.upload-card,
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.upload-card input {
+  display: block;
+  margin: 20px 0;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 15px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #dc2626;
+  margin-top: 15px;
+}
+
+.best-model {
+  border-left: 5px solid #2563eb;
+}
+
+.best-model h3 {
+  font-size: 28px;
+  margin-bottom: 0;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns:
+    repeat(4, 1fr);
+  gap: 15px;
+}
+
+.metric {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.metric span {
+  display: block;
+  color: #667085;
+  margin-bottom: 8px;
+}
+
+.metric strong {
+  font-size: 25px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  color: #667085;
+}
+
+.winner {
+  background: #eff6ff;
+  font-weight: 600;
+}
+
+.insight {
+  border-left: 5px solid #7c3aed;
+}
+
+.insight p {
+  line-height: 1.7;
+  color: #475467;
+}
+
+@media (max-width: 800px) {
+
+  .metrics {
+    grid-template-columns:
+      repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .metrics {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+}
