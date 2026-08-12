@@ -19,8 +19,8 @@ allow_origins=[
 "https://automl-insight-engine.netlify.app",
 ],
 allow_credentials=True,
-allow_methods=[""],
-allow_headers=[""],
+allow_methods=["*"],
+allow_headers=["*"],
 )
 
 @app.get("/")
