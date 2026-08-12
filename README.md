@@ -1,6 +1,6 @@
 # 🚀 AutoML Insight Engine
 
-Analyze. Automate. Predict. Discover.
+> **Analyze. Automate. Predict. Discover.**
 
 An AI-powered, end-to-end Automated Machine Learning platform that ingests raw datasets, automatically detects problem types, trains and compares candidate models, selects the top performer, and translates complex ML metrics into actionable business insights.
 
@@ -43,7 +43,7 @@ Upon uploading a dataset, the system independently profiles data characteristics
 
 ## 🏗️ System Architecture
 
-
+```text
                     ┌──────────────────┐
                     │  React Frontend  │
                     └────────┬─────────┘
@@ -74,10 +74,32 @@ Upon uploading a dataset, the system independently profiles data characteristics
                     │ Optimal Model +  │
                     │ LLM Interpretation│
                     └──────────────────┘
-🛠️ Tech StackDomainTechnologiesFrontendReact, Vite, Axios, HTML5, CSS3BackendPython, FastAPI, Uvicorn, DockerMachine LearningScikit-learn, Pandas, NumPyAI / LLM IntegrationGroq API, Prompt EngineeringHosting & InfraNetlify (Frontend), Render (Backend)🔬 Machine Learning WorkflowPlaintextUpload Dataset ──► Data Profiling ──► Target & Task Detection ──► Data Preprocessing 
+
+```
+
+## 🛠️ Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Frontend** | React, Vite, Axios, HTML5, CSS3 |
+| **Backend** | Python, FastAPI, Uvicorn, Docker |
+| **Machine Learning** | Scikit-learn, Pandas, NumPy |
+| **AI / LLM Integration** | Groq API, Prompt Engineering |
+| **Hosting & Infra** | Netlify (Frontend), Render (Backend) |
+
+---
+
+## 🔬 Machine Learning Workflow
+
+```text
+Upload Dataset ──► Data Profiling ──► Target & Task Detection ──► Data Preprocessing 
                                                                         │
 Results Dashboard ◄── LLM Insights ◄── Best Model Selection ◄── Model Training & Metrics
-📊 Example Use Case: Unsupervised Customer SegmentationWhen provided with an unlabeled dataset containing features like Age, Annual Income, Spending Score, and Order Count:Problem Type Detected: Clustering (Target Column: None)Pipelines Evaluated: K-Means, Agglomerative Clustering, DBSCANBest Model Selected: K-Means (Highest Silhouette Score)LLM Insight Generated: Categorizes high-value customer clusters and suggests target marketing strategies.📁 Repository StructurePlaintextAutoML-Insight-Engine/
+```
+## 📁 Repository Structure
+
+```text
+AutoML-Insight-Engine/
 ├── backend/
 │   ├── agents/          # Agentic workflow logic
 │   ├── core/            # Core system configurations
@@ -97,4 +119,31 @@ Results Dashboard ◄── LLM Insights ◄── Best Model Selection ◄─�
 │   └── package.json
 ├── test/                # Automated test scripts
 └── README.md
-🔐 Configuration & SecuritySensitive configuration settings and API keys (such as GROQ_API_KEY) are managed via environment variables and excluded from version control using .env files.
+```
+
+## ⚡ Quick Start & Local Setup
+
+### Prerequisites
+* Python 3.9+
+* Node.js 18+
+* Docker (optional)
+
+### 1. Backend Setup
+
+```bash
+cd backend
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+### 2. Frontend Setup
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+## 🔐 Configuration & Security
+
+* Sensitive configuration settings and API keys (such as GROQ_API_KEY) are managed via environment variables and excluded from version control using .env files.
