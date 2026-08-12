@@ -1,458 +1,76 @@
-﻿# 🚀 AutoML Insight Engine
+# 🚀 AutoML Insight Engine
 
-> An AI-powered automated machine learning platform that analyzes datasets, automatically identifies the ML problem type, compares suitable models, selects the best-performing model, and generates actionable AI-assisted insights.
+> **Analyze. Automate. Predict. Discover.**
 
-## 🔗 Live Demo
-
-🌐 **Frontend:** https://automl-insight-engine.netlify.app/
-
-🔗 **Backend API:** https://automl-insight-engine.onrender.com/
+An AI-powered, end-to-end Automated Machine Learning platform that ingests raw datasets, automatically detects problem types, trains and compares candidate models, selects the top performer, and translates complex ML metrics into actionable business insights.
 
 ---
 
-# 🧠 Overview
+## 🔗 Live Links
 
-AutoML Insight Engine is an end-to-end AI/ML platform designed to simplify the traditional machine learning workflow.
-
-Instead of manually performing dataset analysis, problem identification, preprocessing, model selection, training, evaluation, and interpretation, the system automates these stages through a unified platform.
-
-The application analyzes an uploaded dataset and determines the most appropriate machine learning approach.
-
-It can identify:
-
-- Classification
-- Regression
-- Clustering
-
-The system then executes the appropriate ML pipeline, compares suitable models, selects the best-performing model, and presents the results through an interactive web interface.
-
-An LLM-powered insight layer is also used to convert technical machine learning results into understandable explanations and actionable insights.
+* 🌐 **Frontend Application:** [automl-insight-engine.netlify.app](https://automl-insight-engine.netlify.app/)
+* ⚙️ **Backend API:** [automl-insight-engine.onrender.com](https://automl-insight-engine.onrender.com/)
 
 ---
 
-# ✨ Key Features
+## 🧠 Overview
 
-## 📊 Automated Dataset Analysis
+Building ML models traditionally demands manual execution across preprocessing, model selection, hyperparameter tuning, evaluation, and translation. **AutoML Insight Engine** eliminates these manual friction points through a unified, fully automated workflow.
 
-Upload a CSV dataset and automatically analyze:
-
-- Dataset dimensions
-- Feature types
-- Numerical features
-- Categorical features
-- Missing values
-- Target column availability
-- Dataset characteristics
-- Basic statistical information
+Upon uploading a dataset, the system independently profiles data characteristics, identifies whether the task requires **Classification**, **Regression**, or **Clustering**, runs an automated ML pipeline, and surfaces results via an interactive dashboard. An integrated **LLM layer** bridges technical outputs and business execution by explaining model findings in natural language.
 
 ---
 
-## 🧠 Intelligent ML Problem Detection
-
-The system automatically determines which type of machine learning problem is appropriate for the dataset.
-
-Example workflow:
-
-text
-Dataset
-   ↓
-Dataset Analysis
-   ↓
-Target Detection
-   ↓
-Problem Classification
-   ↓
-Classification / Regression / Clustering
-
-If no obvious target variable is detected, the system can identify the dataset as an unsupervised learning problem.
-
-Example:
-
-Problem Type: Clustering
-
-Target Column: None
-
-Reason:
-All columns represent customer characteristics
-and no obvious prediction target is available.
-🤖 Automated Model Selection
-
-The platform evaluates suitable machine learning algorithms according to the detected problem type.
-
-The system compares models and identifies the best-performing model based on the appropriate evaluation metrics.
-
-Example:
-
-MODEL COMPARISON
-
-Model 1
-Model 2
-Model 3
-Model 4
-
-        ↓
-
-BEST MODEL
-
-K-Means
-📈 Model Evaluation
-
-The platform provides model evaluation results so users can understand:
-
-Model performance
-Evaluation metrics
-Model comparison
-Best-performing model
-Reason for model selection
-
-The goal is to make model selection more transparent instead of simply returning a prediction.
-
-💡 AI-Powered Insights
-
-The platform integrates an LLM-based insight layer to transform machine learning results into understandable explanations.
-
-Instead of only displaying technical metrics, the system can explain:
-
-What the model discovered
-What the results mean
-Important patterns in the dataset
-Potential business implications
-Possible actions based on the results
-
-This creates a bridge between machine learning outputs and business-oriented insights.
-
-🏗️ System Architecture
-                    USER
-                      │
-                      ▼
-              ┌───────────────┐
-              │ React Frontend│
-              └───────┬───────┘
-                      │
-                      │ HTTP API
-                      ▼
-              ┌───────────────┐
-              │ FastAPI Backend│
-              └───────┬───────┘
-                      │
-          ┌───────────┼───────────┐
-          │           │           │
-          ▼           ▼           ▼
-      Dataset       AutoML       LLM
-      Analysis      Pipeline    Insights
-                      │
-          ┌───────────┼───────────┐
-          │           │           │
-          ▼           ▼           ▼
-    Classification Regression Clustering
-          │           │           │
-          └───────────┼───────────┘
-                      ▼
-              Model Comparison
-                      │
-                      ▼
-                Best Model
-                      │
-                      ▼
-              Results & Insights
-🛠️ Tech Stack
-Frontend
-React
-Vite
-Axios
-HTML
-CSS
-Backend
-Python
-FastAPI
-Uvicorn
-Machine Learning
-Scikit-learn
-Pandas
-NumPy
-Classification Algorithms
-Regression Algorithms
-Clustering Algorithms
-Model Evaluation
-Model Comparison
-AI / LLM
-Groq API
-Large Language Models
-Prompt Engineering
-AI-assisted Insight Generation
-Data Science
-Exploratory Data Analysis
-Data Preprocessing
-Feature Analysis
-Statistical Analysis
-Model Evaluation
-Automated Model Comparison
-🔬 Machine Learning Workflow
-
-The platform follows an automated machine learning workflow:
-
-1. Upload Dataset
-        ↓
-2. Dataset Profiling
-        ↓
-3. Data Quality Analysis
-        ↓
-4. Target Detection
-        ↓
-5. Problem Type Detection
-        ↓
-6. Data Preprocessing
-        ↓
-7. Model Training
-        ↓
-8. Model Comparison
-        ↓
-9. Best Model Selection
-        ↓
-10. AI-Generated Insights
-        ↓
-11. Results Dashboard
-🧩 Supported ML Workflows
-Classification
-
-When a suitable categorical target variable is detected, the engine can treat the problem as a classification task.
-
-Example:
-
-Dataset
-   ↓
-Target Detection
-   ↓
-Classification
-   ↓
-Train Multiple Models
-   ↓
-Compare Performance
-   ↓
-Select Best Model
-Regression
-
-When a numerical prediction target is identified, the system can treat the problem as a regression task.
-
-Example:
-
-Dataset
-   ↓
-Target Detection
-   ↓
-Regression
-   ↓
-Train Multiple Models
-   ↓
-Compare Performance
-   ↓
-Select Best Model
-Clustering
-
-When no obvious target variable is available, the system can identify an unsupervised clustering problem.
-
-Example:
-
-Dataset
-   ↓
-No Target Detected
-   ↓
-Clustering
-   ↓
-Train Clustering Models
-   ↓
-Compare Results
-   ↓
-Select Best Model
-📊 Example: Customer Segmentation
-
-Consider a dataset containing:
-
-Age
-Annual Income
-Spending Score
-Purchases Per Year
-Average Order Value
-Website Visits
-
-The system can determine:
-
-Problem Type:
-Clustering
-
-Target Column:
-None
-
-Reason:
-All columns represent customer characteristics
-and no obvious prediction target is available.
-
-The clustering pipeline can then evaluate suitable clustering approaches.
-
-Example result:
-
-BEST MODEL
-
-K-Means
-
-This type of analysis can be useful for:
-
-Customer segmentation
-Behavioral analysis
-Marketing segmentation
-Customer profiling
-Product targeting
-Business intelligence
-📁 Project Structure
-AutoML-Insight-Engine/
-│
-├── backend/
-│   │
-│   ├── agents/
-│   ├── core/
-│   ├── data/
-│   ├── llm/
-│   ├── ml/
-│   ├── pipelines/
-│   ├── prompts/
-│   ├── services/
-│   ├── tools/
-│   │
-│   ├── main.py
-│   ├── Dockerfile
-│   ├── .dockerignore
-│   └── requirements.txt
-│
-├── frontend/
-│   │
-│   ├── src/
-│   ├── public/
-│   ├── package.json
-│   └── ...
-│
-├── test/
-│
-├── .gitignore
-└── README.md
-🎯 Why I Built This
-
-Traditional machine learning workflows often require users to manually perform several steps:
-
-Data Cleaning
-     ↓
-Exploratory Data Analysis
-     ↓
-Problem Identification
-     ↓
-Feature Engineering
-     ↓
-Model Selection
-     ↓
-Model Training
-     ↓
-Model Evaluation
-     ↓
-Result Interpretation
-
-AutoML Insight Engine attempts to automate this workflow and provide a single interface for dataset analysis, machine learning experimentation, model comparison, and AI-assisted interpretation.
-
-The project was built to explore the intersection of:
-
-Machine Learning
-       +
-Artificial Intelligence
-       +
-Automation
-       +
-Data Science
-       +
-Software Engineering
-🚀 Future Improvements
-
-Planned improvements include:
-
-Advanced feature engineering
-Hyperparameter optimization
-Explainable AI using SHAP
-Advanced data quality reports
-Additional ML algorithms
-Model persistence
-Experiment tracking
-User authentication
-Advanced visualization
-Automated testing
-Cloud deployment
-Containerized deployment
-CI/CD automation
-Model monitoring
-📌 Current Deployment
-
-The current version is deployed using:
-
-Frontend
-   ↓
-Netlify
-   ↓
-React Application
-
-Backend
-   ↓
-Render
-   ↓
-FastAPI Application
-
-The frontend communicates with the backend through REST APIs.
-
-🔐 Security
-
-Sensitive credentials such as API keys are stored using environment variables and are not committed to the repository.
-
-Example:
-
-GROQ_API_KEY
-
-The .env file is excluded from version control.
-
-🧪 Testing
-
-The repository includes a dedicated testing directory for validating application functionality and ML workflows.
-
-test/
-
-Testing will continue to expand as the project evolves.
-
-📈 Project Status
-
-🟢 Active Development
-
-Current capabilities include:
-
-Dataset upload
-Automated dataset analysis
-ML problem detection
-Classification workflow
-Regression workflow
-Clustering workflow
-Model comparison
-Best-model selection
-AI-assisted insights
-React frontend
-FastAPI backend
-REST API communication
-Live frontend deployment
-Live backend deployment
-👨‍💻 Author
-Teja Chavidisetty
-
-AI/ML | Software Engineering | Data Analytics
-
-⭐ If you found this project interesting
-
-Feel free to explore the repository, experiment with different datasets, and follow the project as new machine learning and AI capabilities are added.
-
-AutoML Insight Engine
-
-Analyze.
-Automate.
-Predict.
-Discover.
+## ✨ Key Features
+
+### 📊 Automated Dataset Profiling
+* **Dimensions & Structure:** Identifies row/column counts, numerical vs. categorical data types.
+* **Data Quality Check:** Spots missing values, target column presence, and statistical distributions.
+
+### 🧠 Intelligent Problem Detection
+* Classifies tasks automatically as **Supervised** (Classification/Regression) or **Unsupervised** (Clustering).
+* *Example:* If no explicit target label exists, it automatically triggers unsupervised customer segmentation.
+
+### 🤖 Automated Model Training & Comparison
+* Executes multiple candidate models simultaneously tailored to the identified problem type.
+* Evaluates algorithms using metrics appropriate for the target task (e.g., Accuracy/F1 for Classification, RMSE/R² for Regression, Silhouette Score for Clustering).
+
+### 💡 AI-Powered Business Insights
+* Translates technical validation metrics into actionable plain-English summaries using Large Language Models (LLMs).
+* Highlights data patterns, model limitations, and potential business actions.
+
+---
+
+## 🏗️ System Architecture
+
+```text
+                    ┌──────────────────┐
+                    │  React Frontend  │
+                    └────────┬─────────┘
+                             │ REST API
+                             ▼
+                    ┌──────────────────┐
+                    │ FastAPI Backend  │
+                    └────────┬─────────┘
+                             │
+       ┌─────────────────────┼─────────────────────┐
+       ▼                     ▼                     ▼
+┌──────────────┐    ┌─────────────────┐    ┌──────────────┐
+│ Data Profiling│   │  AutoML Engine  │    │  LLM Layer   │
+└──────────────┘    └────────┬────────┘    └──────────────┘
+                             │
+           ┌─────────────────┼─────────────────┐
+           ▼                 ▼                 ▼
+   ┌──────────────┐  ┌──────────────┐  ┌──────────────┐
+   │Classification│  │  Regression  │  │  Clustering  │
+   └───────┬──────┘  └───────┬──────┘  └───────┬──────┘
+           └─────────────────┼─────────────────┘
+                             ▼
+                    ┌──────────────────┐
+                    │ Model Evaluation │
+                    └────────┬─────────┘
+                             ▼
+                    ┌──────────────────┐
+                    │ Optimal Model +  │
+                    │ LLM Interpretation│
+                    └──────────────────┘
